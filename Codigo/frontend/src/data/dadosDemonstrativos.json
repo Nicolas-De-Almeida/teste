@@ -1,0 +1,1529 @@
+{
+  "usuarios": [
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d01",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Consumidor demonstrativo 1",
+      "email": "consumidor1@exemplo.com",
+      "cidade_uf": "Belo Horizonte - MG",
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d02",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Consumidor demonstrativo 2",
+      "email": "consumidor2@exemplo.com",
+      "cidade_uf": "Contagem - MG",
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d03",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Consumidor demonstrativo 3",
+      "email": "consumidor3@exemplo.com",
+      "cidade_uf": "Nova Lima - MG",
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d04",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Consumidor demonstrativo 4",
+      "email": "consumidor4@exemplo.com",
+      "cidade_uf": "Belo Horizonte - MG",
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d05",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Consumidor demonstrativo 5",
+      "email": "consumidor5@exemplo.com",
+      "cidade_uf": "Campinas - SP",
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d06",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Consumidor demonstrativo 6",
+      "email": "consumidor6@exemplo.com",
+      "cidade_uf": "Uberlândia - MG",
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d07",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Consumidor demonstrativo 7",
+      "email": "consumidor7@exemplo.com",
+      "cidade_uf": "São Paulo - SP",
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d08",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Consumidor demonstrativo 8",
+      "email": "consumidor8@exemplo.com",
+      "cidade_uf": "Belo Horizonte - MG",
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d09",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Consumidor demonstrativo 9",
+      "email": "consumidor9@exemplo.com",
+      "cidade_uf": "Juiz de Fora - MG",
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d10",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Consumidor demonstrativo 10",
+      "email": "consumidor10@exemplo.com",
+      "cidade_uf": "Belo Horizonte - MG",
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d22",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Solar Energy",
+      "email": "solarenergy@exemplo.com",
+      "cidade_uf": "Belo Horizonte - MG",
+      "profissional": {
+        "nome_publico": "Solar Energy",
+        "telefone": "(31) 99999-9999",
+        "email_contato": "solarenergy@exemplo.com",
+        "localizacao": {
+          "cidade": "Belo Horizonte",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação de painéis solares",
+          "Manutenção de sistemas",
+          "Consultoria",
+          "Projetos fotovoltaicos"
+        ],
+        "descricao": "Especialistas em projetos residenciais e comerciais de energia solar.",
+        "foto_perfil_url": "/images/profissionais/solarenergy.png",
+        "imagens_servicos": [
+          "/images/trabalhos/solarenergy-01.webp",
+          "/images/trabalhos/solarenergy-02.webp",
+          "/images/trabalhos/solarenergy-03.webp"
+        ],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d23",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "SolarTech Soluções",
+      "email": "solartech@exemplo.com",
+      "cidade_uf": "Contagem - MG",
+      "profissional": {
+        "nome_publico": "SolarTech Soluções",
+        "telefone": "(31) 98888-8888",
+        "email_contato": "solartech@exemplo.com",
+        "localizacao": {
+          "cidade": "Contagem",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação",
+          "Manutenção"
+        ],
+        "descricao": "Soluções completas em energia solar para residências e empresas.",
+        "foto_perfil_url": null,
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "conta-legada-1",
+      "tipo_usuario": "ADMIN",
+      "nome": "Conta demonstrativa de administração",
+      "email": "conta1@exemplo.com",
+      "cidade_uf": "Belo Horizonte - MG",
+      "demonstrativo": true
+    },
+    {
+      "id": "avaliador-solarenergy-1",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Mariana Silva",
+      "email": "avaliador-solarenergy-1@exemplo.com",
+      "demonstrativo": true
+    },
+    {
+      "id": "avaliador-solarenergy-2",
+      "tipo_usuario": "CONSUMIDOR",
+      "nome": "Ricardo Oliveira",
+      "email": "avaliador-solarenergy-2@exemplo.com",
+      "demonstrativo": true
+    },
+    {
+      "id": "solar-minas",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Solar Minas Engenharia",
+      "email": "solar-minas@exemplo.com",
+      "cidade_uf": "Belo Horizonte - MG",
+      "profissional": {
+        "nome_publico": "Solar Minas Engenharia",
+        "telefone": "(31) 3000-0001",
+        "email_contato": "solar-minas@exemplo.com",
+        "localizacao": {
+          "cidade": "Belo Horizonte",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação",
+          "Projeto",
+          "Manutenção"
+        ],
+        "descricao": "Especialistas em projetos residenciais e comerciais de energia solar.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "soltech",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "SolTech Energia",
+      "email": "soltech@exemplo.com",
+      "cidade_uf": "Contagem - MG",
+      "profissional": {
+        "nome_publico": "SolTech Energia",
+        "telefone": "(31) 3222-2020",
+        "email_contato": "soltech@exemplo.com",
+        "localizacao": {
+          "cidade": "Contagem",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação",
+          "Consultoria",
+          "Projetos"
+        ],
+        "descricao": "Soluções completas em energia solar para residências e empresas.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "energia-limpa",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Energia Limpa Solar",
+      "email": "energia-limpa@exemplo.com",
+      "cidade_uf": "Betim - MG",
+      "profissional": {
+        "nome_publico": "Energia Limpa Solar",
+        "telefone": "(31) 3333-4444",
+        "email_contato": "energia-limpa@exemplo.com",
+        "localizacao": {
+          "cidade": "Betim",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação",
+          "Manutenção",
+          "Limpeza"
+        ],
+        "descricao": "Foco em sistemas residenciais e manutenção preventiva.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "gp-solar",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "GP Solar",
+      "email": "gp-solar@exemplo.com",
+      "cidade_uf": "Nova Lima - MG",
+      "profissional": {
+        "nome_publico": "GP Solar",
+        "telefone": "(31) 3444-5555",
+        "email_contato": "gp-solar@exemplo.com",
+        "localizacao": {
+          "cidade": "Nova Lima",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Projeto",
+          "Instalação",
+          "Consultoria"
+        ],
+        "descricao": "Projetos personalizados e acompanhamento completo.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "solar-prime",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Solar Prime",
+      "email": "solar-prime@exemplo.com",
+      "cidade_uf": "Belo Horizonte - MG",
+      "profissional": {
+        "nome_publico": "Solar Prime",
+        "telefone": "(31) 3555-6666",
+        "email_contato": "solar-prime@exemplo.com",
+        "localizacao": {
+          "cidade": "Belo Horizonte",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação",
+          "Projetos",
+          "Homologação"
+        ],
+        "descricao": "Equipe especializada em sistemas de médio e grande porte.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "ecosolar",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "EcoSolar Soluções",
+      "email": "ecosolar@exemplo.com",
+      "cidade_uf": "Ribeirão das Neves - MG",
+      "profissional": {
+        "nome_publico": "EcoSolar Soluções",
+        "telefone": "(31) 3666-7777",
+        "email_contato": "ecosolar@exemplo.com",
+        "localizacao": {
+          "cidade": "Ribeirão das Neves",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação",
+          "Manutenção",
+          "Consultoria"
+        ],
+        "descricao": "Energia solar com qualidade e atendimento personalizado.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "luz-do-sol",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Luz do Sol Energia",
+      "email": "luz-do-sol@exemplo.com",
+      "cidade_uf": "Sabará - MG",
+      "profissional": {
+        "nome_publico": "Luz do Sol Energia",
+        "telefone": "(31) 3777-8888",
+        "email_contato": "luz-do-sol@exemplo.com",
+        "localizacao": {
+          "cidade": "Sabará",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação",
+          "Consultoria",
+          "Projeto"
+        ],
+        "descricao": "Soluções solares sob medida para pequenos negócios e casas.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "horizonte-solar",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Horizonte Solar",
+      "email": "horizonte-solar@exemplo.com",
+      "cidade_uf": "Betim - MG",
+      "profissional": {
+        "nome_publico": "Horizonte Solar",
+        "telefone": "(31) 3888-9999",
+        "email_contato": "horizonte-solar@exemplo.com",
+        "localizacao": {
+          "cidade": "Betim",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação",
+          "Manutenção",
+          "Projeto"
+        ],
+        "descricao": "Instalação e suporte para sistemas fotovoltaicos.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "ecovolt",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "EcoVolt Engenharia",
+      "email": "ecovolt@exemplo.com",
+      "cidade_uf": "Belo Horizonte - MG",
+      "profissional": {
+        "nome_publico": "EcoVolt Engenharia",
+        "telefone": "(31) 3999-1010",
+        "email_contato": "ecovolt@exemplo.com",
+        "localizacao": {
+          "cidade": "Belo Horizonte",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Projeto",
+          "Instalação",
+          "Homologação"
+        ],
+        "descricao": "Planejamento técnico e instalação de energia solar.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "raio-verde",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Raio Verde Soluções",
+      "email": "raio-verde@exemplo.com",
+      "cidade_uf": "Contagem - MG",
+      "profissional": {
+        "nome_publico": "Raio Verde Soluções",
+        "telefone": "(31) 4000-2020",
+        "email_contato": "raio-verde@exemplo.com",
+        "localizacao": {
+          "cidade": "Contagem",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Manutenção",
+          "Limpeza",
+          "Consultoria"
+        ],
+        "descricao": "Manutenção preventiva e cuidado com painéis solares.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "nova-era-solar",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Nova Era Solar",
+      "email": "nova-era-solar@exemplo.com",
+      "cidade_uf": "Santa Luzia - MG",
+      "profissional": {
+        "nome_publico": "Nova Era Solar",
+        "telefone": "(31) 4111-3030",
+        "email_contato": "nova-era-solar@exemplo.com",
+        "localizacao": {
+          "cidade": "Santa Luzia",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação",
+          "Projeto",
+          "Consultoria"
+        ],
+        "descricao": "Projetos de energia limpa para residências e comércios.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    },
+    {
+      "id": "minas-fotovoltaica",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Minas Fotovoltaica",
+      "email": "minas-fotovoltaica@exemplo.com",
+      "cidade_uf": "Ibirité - MG",
+      "profissional": {
+        "nome_publico": "Minas Fotovoltaica",
+        "telefone": "(31) 4222-4040",
+        "email_contato": "minas-fotovoltaica@exemplo.com",
+        "localizacao": {
+          "cidade": "Ibirité",
+          "uf": "MG",
+          "endereco_referencia": ""
+        },
+        "regioes": [
+          "MG"
+        ],
+        "servicos": [
+          "Instalação",
+          "Manutenção",
+          "Homologação"
+        ],
+        "descricao": "Instalação e acompanhamento de sistemas fotovoltaicos.",
+        "foto_perfil_url": "",
+        "imagens_servicos": [],
+        "status_aprovacao": "APROVADO"
+      },
+      "demonstrativo": true
+    }
+  ],
+  "profissionais": [
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d22",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Solar Energy",
+      "nome_publico": "Solar Energy",
+      "email": "solarenergy@exemplo.com",
+      "telefone": "(31) 99999-9999",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "cidade_uf": "Belo Horizonte - MG",
+      "regiao": "Região Metropolitana de Belo Horizonte",
+      "regiao_atendimento": "Região Metropolitana de BH",
+      "servicos": [
+        "Instalação de painéis solares",
+        "Manutenção de sistemas",
+        "Consultoria",
+        "Projetos fotovoltaicos"
+      ],
+      "avaliacao": 4.8,
+      "totalAvaliacoes": 32,
+      "descricao": "Especialistas em projetos residenciais e comerciais de energia solar.",
+      "foto_perfil_url": "/images/profissionais/solarenergy.png",
+      "imagens_servicos": [
+        "/images/trabalhos/solarenergy-01.webp",
+        "/images/trabalhos/solarenergy-02.webp",
+        "/images/trabalhos/solarenergy-03.webp"
+      ],
+      "imagem": "/images/lista-profissionais/paineis-1.webp",
+      "slug": "solarenergy"
+    },
+    {
+      "id": "651a2b3c4d5e6f7a8b9c0d23",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "SolarTech Soluções",
+      "nome_publico": "SolarTech Soluções",
+      "email": "solartech@exemplo.com",
+      "telefone": "(31) 98888-8888",
+      "cidade": "Contagem",
+      "uf": "MG",
+      "cidade_uf": "Contagem - MG",
+      "regiao": "Contagem e Belo Horizonte",
+      "regiao_atendimento": "Contagem e Belo Horizonte",
+      "servicos": [
+        "Instalação",
+        "Manutenção"
+      ],
+      "avaliacao": 4.5,
+      "totalAvaliacoes": 18,
+      "descricao": "Soluções completas em energia solar para residências e empresas.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": null,
+      "slug": "solartech"
+    },
+    {
+      "id": "solar-minas",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Solar Minas Engenharia",
+      "nome_publico": "Solar Minas Engenharia",
+      "email": "solar-minas@exemplo.com",
+      "telefone": "(31) 3000-0001",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "cidade_uf": "Belo Horizonte - MG",
+      "regiao": "Região Metropolitana de Belo Horizonte",
+      "regiao_atendimento": "Região Metropolitana de Belo Horizonte",
+      "servicos": [
+        "Instalação",
+        "Projeto",
+        "Manutenção"
+      ],
+      "avaliacao": 4.8,
+      "totalAvaliacoes": 32,
+      "descricao": "Especialistas em projetos residenciais e comerciais de energia solar.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-1.webp",
+      "slug": "solar-minas"
+    },
+    {
+      "id": "soltech",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "SolTech Energia",
+      "nome_publico": "SolTech Energia",
+      "email": "soltech@exemplo.com",
+      "telefone": "(31) 3222-2020",
+      "cidade": "Contagem",
+      "uf": "MG",
+      "cidade_uf": "Contagem - MG",
+      "regiao": "Contagem e Belo Horizonte",
+      "regiao_atendimento": "Contagem e Belo Horizonte",
+      "servicos": [
+        "Instalação",
+        "Consultoria",
+        "Projetos"
+      ],
+      "avaliacao": 4.5,
+      "totalAvaliacoes": 18,
+      "descricao": "Soluções completas em energia solar para residências e empresas.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": null,
+      "slug": "soltech"
+    },
+    {
+      "id": "energia-limpa",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Energia Limpa Solar",
+      "nome_publico": "Energia Limpa Solar",
+      "email": "energia-limpa@exemplo.com",
+      "telefone": "(31) 3333-4444",
+      "cidade": "Betim",
+      "uf": "MG",
+      "cidade_uf": "Betim - MG",
+      "regiao": "Betim e região",
+      "regiao_atendimento": "Betim e região",
+      "servicos": [
+        "Instalação",
+        "Manutenção",
+        "Limpeza"
+      ],
+      "avaliacao": 4.3,
+      "totalAvaliacoes": 21,
+      "descricao": "Foco em sistemas residenciais e manutenção preventiva.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-3.webp",
+      "slug": "energia-limpa"
+    },
+    {
+      "id": "gp-solar",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "GP Solar",
+      "nome_publico": "GP Solar",
+      "email": "gp-solar@exemplo.com",
+      "telefone": "(31) 3444-5555",
+      "cidade": "Nova Lima",
+      "uf": "MG",
+      "cidade_uf": "Nova Lima - MG",
+      "regiao": "Nova Lima e Belo Horizonte",
+      "regiao_atendimento": "Nova Lima e Belo Horizonte",
+      "servicos": [
+        "Projeto",
+        "Instalação",
+        "Consultoria"
+      ],
+      "avaliacao": 4.7,
+      "totalAvaliacoes": 40,
+      "descricao": "Projetos personalizados e acompanhamento completo.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-2.webp",
+      "slug": "gp-solar"
+    },
+    {
+      "id": "solar-prime",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Solar Prime",
+      "nome_publico": "Solar Prime",
+      "email": "solar-prime@exemplo.com",
+      "telefone": "(31) 3555-6666",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "cidade_uf": "Belo Horizonte - MG",
+      "regiao": "Belo Horizonte e região",
+      "regiao_atendimento": "Belo Horizonte e região",
+      "servicos": [
+        "Instalação",
+        "Projetos",
+        "Homologação"
+      ],
+      "avaliacao": 4.2,
+      "totalAvaliacoes": 15,
+      "descricao": "Equipe especializada em sistemas de médio e grande porte.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-1.webp",
+      "slug": "solar-prime"
+    },
+    {
+      "id": "ecosolar",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "EcoSolar Soluções",
+      "nome_publico": "EcoSolar Soluções",
+      "email": "ecosolar@exemplo.com",
+      "telefone": "(31) 3666-7777",
+      "cidade": "Ribeirão das Neves",
+      "uf": "MG",
+      "cidade_uf": "Ribeirão das Neves - MG",
+      "regiao": "Região Metropolitana de Belo Horizonte",
+      "regiao_atendimento": "Região Metropolitana de Belo Horizonte",
+      "servicos": [
+        "Instalação",
+        "Manutenção",
+        "Consultoria"
+      ],
+      "avaliacao": 4.6,
+      "totalAvaliacoes": 27,
+      "descricao": "Energia solar com qualidade e atendimento personalizado.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-2.webp",
+      "slug": "ecosolar"
+    },
+    {
+      "id": "luz-do-sol",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Luz do Sol Energia",
+      "nome_publico": "Luz do Sol Energia",
+      "email": "luz-do-sol@exemplo.com",
+      "telefone": "(31) 3777-8888",
+      "cidade": "Sabará",
+      "uf": "MG",
+      "cidade_uf": "Sabará - MG",
+      "regiao": "Sabará e Belo Horizonte",
+      "regiao_atendimento": "Sabará e Belo Horizonte",
+      "servicos": [
+        "Instalação",
+        "Consultoria",
+        "Projeto"
+      ],
+      "avaliacao": 4.9,
+      "totalAvaliacoes": 12,
+      "descricao": "Soluções solares sob medida para pequenos negócios e casas.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-3.webp",
+      "slug": "luz-do-sol"
+    },
+    {
+      "id": "horizonte-solar",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Horizonte Solar",
+      "nome_publico": "Horizonte Solar",
+      "email": "horizonte-solar@exemplo.com",
+      "telefone": "(31) 3888-9999",
+      "cidade": "Betim",
+      "uf": "MG",
+      "cidade_uf": "Betim - MG",
+      "regiao": "Betim e Contagem",
+      "regiao_atendimento": "Betim e Contagem",
+      "servicos": [
+        "Instalação",
+        "Manutenção",
+        "Projeto"
+      ],
+      "avaliacao": 4.4,
+      "totalAvaliacoes": 16,
+      "descricao": "Instalação e suporte para sistemas fotovoltaicos.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-1.webp",
+      "slug": "horizonte-solar"
+    },
+    {
+      "id": "ecovolt",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "EcoVolt Engenharia",
+      "nome_publico": "EcoVolt Engenharia",
+      "email": "ecovolt@exemplo.com",
+      "telefone": "(31) 3999-1010",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "cidade_uf": "Belo Horizonte - MG",
+      "regiao": "Belo Horizonte e região",
+      "regiao_atendimento": "Belo Horizonte e região",
+      "servicos": [
+        "Projeto",
+        "Instalação",
+        "Homologação"
+      ],
+      "avaliacao": 4.7,
+      "totalAvaliacoes": 23,
+      "descricao": "Planejamento técnico e instalação de energia solar.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-2.webp",
+      "slug": "ecovolt"
+    },
+    {
+      "id": "raio-verde",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Raio Verde Soluções",
+      "nome_publico": "Raio Verde Soluções",
+      "email": "raio-verde@exemplo.com",
+      "telefone": "(31) 4000-2020",
+      "cidade": "Contagem",
+      "uf": "MG",
+      "cidade_uf": "Contagem - MG",
+      "regiao": "Contagem e Belo Horizonte",
+      "regiao_atendimento": "Contagem e Belo Horizonte",
+      "servicos": [
+        "Manutenção",
+        "Limpeza",
+        "Consultoria"
+      ],
+      "avaliacao": 4.1,
+      "totalAvaliacoes": 9,
+      "descricao": "Manutenção preventiva e cuidado com painéis solares.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-3.webp",
+      "slug": "raio-verde"
+    },
+    {
+      "id": "nova-era-solar",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Nova Era Solar",
+      "nome_publico": "Nova Era Solar",
+      "email": "nova-era-solar@exemplo.com",
+      "telefone": "(31) 4111-3030",
+      "cidade": "Santa Luzia",
+      "uf": "MG",
+      "cidade_uf": "Santa Luzia - MG",
+      "regiao": "Santa Luzia e região",
+      "regiao_atendimento": "Santa Luzia e região",
+      "servicos": [
+        "Instalação",
+        "Projeto",
+        "Consultoria"
+      ],
+      "avaliacao": 4.5,
+      "totalAvaliacoes": 14,
+      "descricao": "Projetos de energia limpa para residências e comércios.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-1.webp",
+      "slug": "nova-era-solar"
+    },
+    {
+      "id": "minas-fotovoltaica",
+      "tipo_usuario": "PROFISSIONAL",
+      "nome": "Minas Fotovoltaica",
+      "nome_publico": "Minas Fotovoltaica",
+      "email": "minas-fotovoltaica@exemplo.com",
+      "telefone": "(31) 4222-4040",
+      "cidade": "Ibirité",
+      "uf": "MG",
+      "cidade_uf": "Ibirité - MG",
+      "regiao": "Ibirité e região",
+      "regiao_atendimento": "Ibirité e região",
+      "servicos": [
+        "Instalação",
+        "Manutenção",
+        "Homologação"
+      ],
+      "avaliacao": 4.6,
+      "totalAvaliacoes": 19,
+      "descricao": "Instalação e acompanhamento de sistemas fotovoltaicos.",
+      "foto_perfil_url": null,
+      "imagens_servicos": [],
+      "imagem": "/images/lista-profissionais/paineis-2.webp",
+      "slug": "minas-fotovoltaica"
+    }
+  ],
+  "avaliacoes": [
+    {
+      "id": "avaliacao-001",
+      "nome_usuario": "Mariana Silva",
+      "nota": 5,
+      "comentario": "Ótimo atendimento e serviço bem executado.",
+      "data_criacao": "2026-10-10",
+      "profissional_id": "651a2b3c4d5e6f7a8b9c0d22",
+      "usuario_id": "avaliador-solarenergy-1"
+    },
+    {
+      "id": "avaliacao-002",
+      "nome_usuario": "Ricardo Oliveira",
+      "nota": 4,
+      "comentario": "A instalação foi realizada dentro do prazo.",
+      "profissional_id": "651a2b3c4d5e6f7a8b9c0d22",
+      "usuario_id": "avaliador-solarenergy-2"
+    }
+  ],
+  "simulacoes": [
+    {
+      "id": "789a1b2c3d4e5f6a7b8c9d01",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d01",
+      "titulo": "Residência no Centro",
+      "localizacao": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG",
+        "cep": "30110-012",
+        "coordenadas": {
+          "lat": -19.92,
+          "lng": -43.94
+        }
+      },
+      "consumo": {
+        "kwh_mensal": 300,
+        "valor_conta": 280,
+        "distribuidora": "CEMIG"
+      },
+      "imovel": {
+        "tipo_telhado": "Telhado Padrão",
+        "direcao_telhado": "Noroeste",
+        "area_disponivel_m2": 32,
+        "sombreamento": "Nenhuma Sombra"
+      },
+      "criado_em": "2026-10-17T12:00:00Z"
+    },
+    {
+      "id": "789a1b2c3d4e5f6a7b8c9d02",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d02",
+      "titulo": "Casa em Contagem",
+      "localizacao": {
+        "cidade": "Contagem",
+        "uf": "MG",
+        "cep": "32010-010",
+        "coordenadas": {
+          "lat": -19.93,
+          "lng": -44.05
+        }
+      },
+      "consumo": {
+        "kwh_mensal": 420,
+        "valor_conta": 399,
+        "distribuidora": "CEMIG"
+      },
+      "imovel": {
+        "tipo_telhado": "Telhado Cerâmico",
+        "direcao_telhado": "Norte",
+        "area_disponivel_m2": 40,
+        "sombreamento": "Sombra Parcial"
+      },
+      "criado_em": "2026-10-18T09:29:00Z"
+    },
+    {
+      "id": "789a1b2c3d4e5f6a7b8c9d03",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d03",
+      "titulo": "Residência em Nova Lima",
+      "localizacao": {
+        "cidade": "Nova Lima",
+        "uf": "MG",
+        "cep": "34000-001",
+        "coordenadas": {
+          "lat": -19.99,
+          "lng": -43.85
+        }
+      },
+      "consumo": {
+        "kwh_mensal": 230,
+        "valor_conta": 214,
+        "distribuidora": "CEMIG"
+      },
+      "imovel": {
+        "tipo_telhado": "Laje",
+        "direcao_telhado": "Noroeste",
+        "area_disponivel_m2": 28,
+        "sombreamento": "Nenhuma Sombra"
+      },
+      "criado_em": "2026-10-18T14:14:00Z"
+    },
+    {
+      "id": "789a1b2c3d4e5f6a7b8c9d04",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d04",
+      "titulo": "Casa no Barreiro",
+      "localizacao": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG",
+        "cep": "30640-070",
+        "coordenadas": {
+          "lat": -19.98,
+          "lng": -44.02
+        }
+      },
+      "consumo": {
+        "kwh_mensal": 540,
+        "valor_conta": 529,
+        "distribuidora": "CEMIG"
+      },
+      "imovel": {
+        "tipo_telhado": "Telhado Padrão",
+        "direcao_telhado": "Norte",
+        "area_disponivel_m2": 52,
+        "sombreamento": "Pouca Sombra"
+      },
+      "criado_em": "2026-10-19T11:44:00Z"
+    },
+    {
+      "id": "789a1b2c3d4e5f6a7b8c9d05",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d05",
+      "titulo": "Residência em Campinas",
+      "localizacao": {
+        "cidade": "Campinas",
+        "uf": "SP",
+        "cep": "13010-111",
+        "coordenadas": {
+          "lat": -22.91,
+          "lng": -47.06
+        }
+      },
+      "consumo": {
+        "kwh_mensal": 650,
+        "valor_conta": 592,
+        "distribuidora": "CPFL Paulista"
+      },
+      "imovel": {
+        "tipo_telhado": "Telhado Metálico",
+        "direcao_telhado": "Norte",
+        "area_disponivel_m2": 60,
+        "sombreamento": "Nenhuma Sombra"
+      },
+      "criado_em": "2026-10-20T08:19:00Z"
+    },
+    {
+      "id": "789a1b2c3d4e5f6a7b8c9d06",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d06",
+      "titulo": "Casa em Uberlândia",
+      "localizacao": {
+        "cidade": "Uberlândia",
+        "uf": "MG",
+        "cep": "38400-100",
+        "coordenadas": {
+          "lat": -18.91,
+          "lng": -48.27
+        }
+      },
+      "consumo": {
+        "kwh_mensal": 810,
+        "valor_conta": 770,
+        "distribuidora": "CEMIG"
+      },
+      "imovel": {
+        "tipo_telhado": "Telhado Cerâmico",
+        "direcao_telhado": "Nordeste",
+        "area_disponivel_m2": 76,
+        "sombreamento": "Nenhuma Sombra"
+      },
+      "criado_em": "2026-10-20T15:59:00Z"
+    },
+    {
+      "id": "789a1b2c3d4e5f6a7b8c9d07",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d07",
+      "titulo": "Residência em São Paulo",
+      "localizacao": {
+        "cidade": "São Paulo",
+        "uf": "SP",
+        "cep": "01001-000",
+        "coordenadas": {
+          "lat": -23.55,
+          "lng": -46.63
+        }
+      },
+      "consumo": {
+        "kwh_mensal": 350,
+        "valor_conta": 312,
+        "distribuidora": "Enel São Paulo"
+      },
+      "imovel": {
+        "tipo_telhado": "Telhado Padrão",
+        "direcao_telhado": "Norte",
+        "area_disponivel_m2": 36,
+        "sombreamento": "Sombra Parcial"
+      },
+      "criado_em": "2026-10-21T10:09:00Z"
+    },
+    {
+      "id": "789a1b2c3d4e5f6a7b8c9d08",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d08",
+      "titulo": "Casa na Pampulha",
+      "localizacao": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG",
+        "cep": "31310-260",
+        "coordenadas": {
+          "lat": -19.85,
+          "lng": -43.97
+        }
+      },
+      "consumo": {
+        "kwh_mensal": 720,
+        "valor_conta": 684,
+        "distribuidora": "CEMIG"
+      },
+      "imovel": {
+        "tipo_telhado": "Telhado Cerâmico",
+        "direcao_telhado": "Norte",
+        "area_disponivel_m2": 68,
+        "sombreamento": "Nenhuma Sombra"
+      },
+      "criado_em": "2026-10-22T13:24:00Z"
+    },
+    {
+      "id": "789a1b2c3d4e5f6a7b8c9d09",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d09",
+      "titulo": "Residência em Juiz de Fora",
+      "localizacao": {
+        "cidade": "Juiz de Fora",
+        "uf": "MG",
+        "cep": "36010-000",
+        "coordenadas": {
+          "lat": -21.76,
+          "lng": -43.35
+        }
+      },
+      "consumo": {
+        "kwh_mensal": 485,
+        "valor_conta": 446,
+        "distribuidora": "Energisa Minas Rio"
+      },
+      "imovel": {
+        "tipo_telhado": "Telhado Padrão",
+        "direcao_telhado": "Noroeste",
+        "area_disponivel_m2": 48,
+        "sombreamento": "Pouca Sombra"
+      },
+      "criado_em": "2026-10-23T07:49:00Z"
+    },
+    {
+      "id": "789a1b2c3d4e5f6a7b8c9d10",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d10",
+      "titulo": "Casa em Belo Horizonte",
+      "localizacao": {
+        "cidade": "Belo Horizonte",
+        "uf": "MG",
+        "cep": "30310-020",
+        "coordenadas": {
+          "lat": -19.94,
+          "lng": -43.93
+        }
+      },
+      "consumo": {
+        "kwh_mensal": 950,
+        "valor_conta": 921,
+        "distribuidora": "CEMIG"
+      },
+      "imovel": {
+        "tipo_telhado": "Telhado Metálico",
+        "direcao_telhado": "Norte",
+        "area_disponivel_m2": 88,
+        "sombreamento": "Nenhuma Sombra"
+      },
+      "criado_em": "2026-10-24T11:59:00Z"
+    }
+  ],
+  "resultados": [
+    {
+      "id": "999f1b2c3d4e5f6a7b8c9d01",
+      "simulacao_id": "789a1b2c3d4e5f6a7b8c9d01",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d01",
+      "tarifa_aplicada": {
+        "concessionaria": "CEMIG",
+        "valor_kwh": 0.95,
+        "data_referencia": "2026-10-17T12:01:00Z"
+      },
+      "resultado_final": {
+        "potencia_kwp": 3.3,
+        "quantidade_paineis": 6,
+        "orientacao_recomendada": "Norte",
+        "inclinacao_recomendada_graus": 20,
+        "geracao_mensal_estimada_kwh": [
+          350,
+          340,
+          360,
+          330,
+          300,
+          280,
+          290,
+          330,
+          350,
+          380,
+          370,
+          360
+        ],
+        "geracao_anual_kwh": 4040,
+        "economia_mensal_estimada": 200,
+        "economia_anual_estimada": 2400,
+        "investimento_estimado": 15000,
+        "payback_meses": 75
+      },
+      "calculado_em": "2026-10-17T12:01:00Z"
+    },
+    {
+      "id": "999f1b2c3d4e5f6a7b8c9d02",
+      "simulacao_id": "789a1b2c3d4e5f6a7b8c9d02",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d02",
+      "tarifa_aplicada": {
+        "concessionaria": "CEMIG",
+        "valor_kwh": 0.95,
+        "data_referencia": "2026-10-18T09:30:00Z"
+      },
+      "resultado_final": {
+        "potencia_kwp": 4.4,
+        "quantidade_paineis": 8,
+        "orientacao_recomendada": "Norte",
+        "inclinacao_recomendada_graus": 22,
+        "geracao_mensal_estimada_kwh": [
+          465,
+          450,
+          475,
+          435,
+          395,
+          370,
+          380,
+          435,
+          465,
+          505,
+          490,
+          470
+        ],
+        "geracao_anual_kwh": 5335,
+        "economia_mensal_estimada": 285,
+        "economia_anual_estimada": 3420,
+        "investimento_estimado": 19800,
+        "payback_meses": 69
+      },
+      "calculado_em": "2026-10-18T09:30:00Z"
+    },
+    {
+      "id": "999f1b2c3d4e5f6a7b8c9d03",
+      "simulacao_id": "789a1b2c3d4e5f6a7b8c9d03",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d03",
+      "tarifa_aplicada": {
+        "concessionaria": "CEMIG",
+        "valor_kwh": 0.93,
+        "data_referencia": "2026-10-18T14:15:00Z"
+      },
+      "resultado_final": {
+        "potencia_kwp": 2.75,
+        "quantidade_paineis": 5,
+        "orientacao_recomendada": "Noroeste",
+        "inclinacao_recomendada_graus": 18,
+        "geracao_mensal_estimada_kwh": [
+          290,
+          280,
+          295,
+          270,
+          245,
+          230,
+          235,
+          270,
+          290,
+          315,
+          305,
+          295
+        ],
+        "geracao_anual_kwh": 3320,
+        "economia_mensal_estimada": 175,
+        "economia_anual_estimada": 2100,
+        "investimento_estimado": 13200,
+        "payback_meses": 75
+      },
+      "calculado_em": "2026-10-18T14:15:00Z"
+    },
+    {
+      "id": "999f1b2c3d4e5f6a7b8c9d04",
+      "simulacao_id": "789a1b2c3d4e5f6a7b8c9d04",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d04",
+      "tarifa_aplicada": {
+        "concessionaria": "CEMIG",
+        "valor_kwh": 0.98,
+        "data_referencia": "2026-10-19T11:45:00Z"
+      },
+      "resultado_final": {
+        "potencia_kwp": 5.5,
+        "quantidade_paineis": 10,
+        "orientacao_recomendada": "Norte",
+        "inclinacao_recomendada_graus": 21,
+        "geracao_mensal_estimada_kwh": [
+          580,
+          560,
+          590,
+          540,
+          490,
+          460,
+          470,
+          540,
+          580,
+          630,
+          610,
+          590
+        ],
+        "geracao_anual_kwh": 6640,
+        "economia_mensal_estimada": 370,
+        "economia_anual_estimada": 4440,
+        "investimento_estimado": 24500,
+        "payback_meses": 66
+      },
+      "calculado_em": "2026-10-19T11:45:00Z"
+    },
+    {
+      "id": "999f1b2c3d4e5f6a7b8c9d05",
+      "simulacao_id": "789a1b2c3d4e5f6a7b8c9d05",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d05",
+      "tarifa_aplicada": {
+        "concessionaria": "CPFL Paulista",
+        "valor_kwh": 0.91,
+        "data_referencia": "2026-10-20T08:20:00Z"
+      },
+      "resultado_final": {
+        "potencia_kwp": 6.6,
+        "quantidade_paineis": 12,
+        "orientacao_recomendada": "Norte",
+        "inclinacao_recomendada_graus": 19,
+        "geracao_mensal_estimada_kwh": [
+          700,
+          675,
+          710,
+          650,
+          590,
+          555,
+          565,
+          650,
+          700,
+          760,
+          735,
+          710
+        ],
+        "geracao_anual_kwh": 8000,
+        "economia_mensal_estimada": 440,
+        "economia_anual_estimada": 5280,
+        "investimento_estimado": 29400,
+        "payback_meses": 67
+      },
+      "calculado_em": "2026-10-20T08:20:00Z"
+    },
+    {
+      "id": "999f1b2c3d4e5f6a7b8c9d06",
+      "simulacao_id": "789a1b2c3d4e5f6a7b8c9d06",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d06",
+      "tarifa_aplicada": {
+        "concessionaria": "CEMIG",
+        "valor_kwh": 0.95,
+        "data_referencia": "2026-10-20T16:00:00Z"
+      },
+      "resultado_final": {
+        "potencia_kwp": 8.25,
+        "quantidade_paineis": 15,
+        "orientacao_recomendada": "Nordeste",
+        "inclinacao_recomendada_graus": 20,
+        "geracao_mensal_estimada_kwh": [
+          870,
+          840,
+          885,
+          810,
+          735,
+          690,
+          705,
+          810,
+          870,
+          945,
+          915,
+          885
+        ],
+        "geracao_anual_kwh": 9960,
+        "economia_mensal_estimada": 560,
+        "economia_anual_estimada": 6720,
+        "investimento_estimado": 36500,
+        "payback_meses": 65
+      },
+      "calculado_em": "2026-10-20T16:00:00Z"
+    },
+    {
+      "id": "999f1b2c3d4e5f6a7b8c9d07",
+      "simulacao_id": "789a1b2c3d4e5f6a7b8c9d07",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d07",
+      "tarifa_aplicada": {
+        "concessionaria": "Enel São Paulo",
+        "valor_kwh": 0.89,
+        "data_referencia": "2026-10-21T10:10:00Z"
+      },
+      "resultado_final": {
+        "potencia_kwp": 3.85,
+        "quantidade_paineis": 7,
+        "orientacao_recomendada": "Norte",
+        "inclinacao_recomendada_graus": 23,
+        "geracao_mensal_estimada_kwh": [
+          405,
+          390,
+          410,
+          375,
+          340,
+          320,
+          325,
+          375,
+          405,
+          440,
+          425,
+          410
+        ],
+        "geracao_anual_kwh": 4620,
+        "economia_mensal_estimada": 245,
+        "economia_anual_estimada": 2940,
+        "investimento_estimado": 17300,
+        "payback_meses": 71
+      },
+      "calculado_em": "2026-10-21T10:10:00Z"
+    },
+    {
+      "id": "999f1b2c3d4e5f6a7b8c9d08",
+      "simulacao_id": "789a1b2c3d4e5f6a7b8c9d08",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d08",
+      "tarifa_aplicada": {
+        "concessionaria": "CEMIG",
+        "valor_kwh": 0.95,
+        "data_referencia": "2026-10-22T13:25:00Z"
+      },
+      "resultado_final": {
+        "potencia_kwp": 7.15,
+        "quantidade_paineis": 13,
+        "orientacao_recomendada": "Norte",
+        "inclinacao_recomendada_graus": 20,
+        "geracao_mensal_estimada_kwh": [
+          755,
+          730,
+          770,
+          705,
+          640,
+          600,
+          615,
+          705,
+          755,
+          820,
+          795,
+          770
+        ],
+        "geracao_anual_kwh": 8660,
+        "economia_mensal_estimada": 480,
+        "economia_anual_estimada": 5760,
+        "investimento_estimado": 31900,
+        "payback_meses": 66
+      },
+      "calculado_em": "2026-10-22T13:25:00Z"
+    },
+    {
+      "id": "999f1b2c3d4e5f6a7b8c9d09",
+      "simulacao_id": "789a1b2c3d4e5f6a7b8c9d09",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d09",
+      "tarifa_aplicada": {
+        "concessionaria": "Energisa Minas Rio",
+        "valor_kwh": 0.92,
+        "data_referencia": "2026-10-23T07:50:00Z"
+      },
+      "resultado_final": {
+        "potencia_kwp": 4.95,
+        "quantidade_paineis": 9,
+        "orientacao_recomendada": "Noroeste",
+        "inclinacao_recomendada_graus": 24,
+        "geracao_mensal_estimada_kwh": [
+          525,
+          505,
+          535,
+          490,
+          445,
+          415,
+          425,
+          490,
+          525,
+          570,
+          550,
+          535
+        ],
+        "geracao_anual_kwh": 6010,
+        "economia_mensal_estimada": 320,
+        "economia_anual_estimada": 3840,
+        "investimento_estimado": 22100,
+        "payback_meses": 69
+      },
+      "calculado_em": "2026-10-23T07:50:00Z"
+    },
+    {
+      "id": "999f1b2c3d4e5f6a7b8c9d10",
+      "simulacao_id": "789a1b2c3d4e5f6a7b8c9d10",
+      "usuario_id": "651a2b3c4d5e6f7a8b9c0d10",
+      "tarifa_aplicada": {
+        "concessionaria": "CEMIG",
+        "valor_kwh": 0.97,
+        "data_referencia": "2026-10-24T12:00:00Z"
+      },
+      "resultado_final": {
+        "potencia_kwp": 9.35,
+        "quantidade_paineis": 17,
+        "orientacao_recomendada": "Norte",
+        "inclinacao_recomendada_graus": 21,
+        "geracao_mensal_estimada_kwh": [
+          990,
+          955,
+          1005,
+          920,
+          835,
+          785,
+          800,
+          920,
+          990,
+          1075,
+          1040,
+          1005
+        ],
+        "geracao_anual_kwh": 11320,
+        "economia_mensal_estimada": 650,
+        "economia_anual_estimada": 7800,
+        "investimento_estimado": 41200,
+        "payback_meses": 63
+      },
+      "calculado_em": "2026-10-24T12:00:00Z"
+    }
+  ]
+}

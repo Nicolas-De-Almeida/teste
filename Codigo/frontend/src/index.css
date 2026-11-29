@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", sans-serif;
+}
+
+:root {
+  --geosolar-primary: #123C37;
+  --geosolar-primary-hover: #0D2D29;
+  --geosolar-green: #3F7A3C;
+  --geosolar-yellow: #FDB913;
+  --geosolar-yellow-hover: #E6A800;
+  --geosolar-yellow-text: #172A26;
+  --geosolar-bg: #F0EAE4;
+  --geosolar-surface: #FFFFFF;
+  --geosolar-text: #173D32;
+  --geosolar-text-secondary: #52635C;
+  --geosolar-border: #D1DED4;
+  --geosolar-error: #B42318;
+  --geosolar-success: #164D33;
+  --geosolar-focus: #176443;
+  --geosolar-control-min: 44px;
+  --geosolar-radius-sm: 0.5rem;
+  --geosolar-radius-md: 0.75rem;
+  --geosolar-radius-lg: 1.25rem;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.5;
+}
+
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--geosolar-focus);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: 0.5rem;
+  z-index: 100;
+  transform: translateY(-150%);
+  border-radius: var(--geosolar-radius-sm);
+  background: var(--geosolar-surface);
+  color: var(--geosolar-primary);
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}

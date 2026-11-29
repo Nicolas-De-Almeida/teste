@@ -1,0 +1,1 @@
+export const estiloCampo = "w-full rounded-xl border border-[#D1DED4] bg-white text-[#123C37] shadow-sm transition-colors placeholder:text-[#52635C] focus:border-[#123C37] focus:outline-2 focus:outline-offset-2 focus:outline-[#123C37] aria-invalid:border-red-700 aria-invalid:bg-red-50";

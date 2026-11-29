@@ -1,0 +1,11 @@
+package br.com.geosolar.model;
+
+public enum TipoTelhado {
+    TELHADO_PLANO_LAJE,
+    TELHADO_PADRAO,
+    TELHADO_INGREME,
+    TELHADO_UMA_AGUA,
+    TELHADO_DUAS_AGUAS,
+    TELHADO_MULTIPLAS_AGUAS,
+    TELHADO_EMBUTIDO_PLATIBANDA
+}

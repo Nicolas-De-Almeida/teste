@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "Please cite this software using these metadata."
+type: software
+title: "GeoSolar"
+abstract: "O GeoSolar é uma plataforma web desenvolvida para auxiliar na análise de viabilidade da instalação de sistemas de energia solar em imóveis e terrenos."
+
+authors:
+  - family-names: "Guedes"
+    given-names: "Gustavo Ryan Gomes"
+  - family-names: "da Silva"
+    given-names: "Lucas Gomes Esteves"
+  - family-names: "Moura"
+    given-names: "Luiz Gustavo"
+  - family-names: "Motta"
+    given-names: "Mateus Andrade"
+  - family-names: "de Almeida"
+    given-names: "Nicolas Rodrigues Bessa"
+  - family-names: "Braga"
+    given-names: "Warlley Silva Baião"
+  - name-suffix: "Professor"
+    affiliation: "PUC Minas"
+    family-names: "Maia Filho"
+    given-names: "Danilo de Quadros"
+  - name-suffix: "Professor"
+    affiliation: "PUC Minas"
+    family-names: "Barros"
+    given-names: "Diego Augusto de Faria"
+  - name-suffix: "Professor"
+    affiliation: "PUC Minas"
+    family-names: "Caldeira"
+    given-names: "Laís Soares"
+
+keywords:
+  - "Energia solar"
+  - "Viabilidade"
+  - "Energia renovável"
+  - "Geolocalização"
+  - "Aplicação web"
+
+repository-code: "https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-2-ti2-8243100-mentalist"
+license: CC-BY-4.0
+version: 1.0.0
+date-released: "2026-11-02"
